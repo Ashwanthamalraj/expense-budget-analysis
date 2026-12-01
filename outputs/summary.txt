@@ -1,0 +1,39 @@
+PERSONAL EXPENSE & BUDGET ANALYSIS - KEY INSIGHTS
+====================================================
+Period                       : Jan 2025 - Dec 2025
+Total income                 : ₹592,000
+Total expenses               : ₹431,011
+Total savings                : ₹160,989  (overall savings rate 27.2%)
+Average monthly expense      : ₹35,918
+Total budgeted               : ₹468,600  | actual ₹431,011 (-8.0% vs budget)
+
+Highest-spend month          : December (₹41,350)
+Lowest-spend month           : July (₹29,423)
+Best savings month           : February (₹18,741, 36.0%)
+Worst savings month          : October (₹5,435, 12.1%)
+Months with negative savings : 0
+
+Top 3 categories             : Rent (33%), Groceries (14%), Shopping (11%)
+Fixed costs (rent+util+subs) : ₹194,627 = 45% of spending
+Weekend spending share       : 32% of total (2 of 7 days)
+Most used payment method     : UPI
+
+Category-months over budget  : 46 of 144 (32%)
+Biggest overrun categories   : Travel (4 months, ₹11,104), Utilities (9 months, ₹8,070), Shopping (10 months, ₹6,131)
+Always within budget         : Health, Rent, Subscriptions
+
+Savings trend                : -426 INR per month (linear fit)
+Expense trend                : +181 INR per month (linear fit)
+Savings forecast next 3 mo   : ₹10,645, ₹10,219, ₹9,793
+
+Unusually large expenses (z>2.5): 3
+   08 Sep 2025  Transport      Fuel               ₹430  (z=3.11)
+   10 Jul 2025  Dining Out     Cafe               ₹1,094  (z=3.08)
+   20 Oct 2025  Groceries      Milk & dairy       ₹1,369  (z=2.76)
+
+RECOMMENDATIONS
+1. Re-base budgets for chronic overrun categories or cut discretionary spend there.
+2. Create a sinking fund for seasonal spikes (festive months, summer bills, travel).
+3. Automate savings on salary day (pay yourself first) instead of saving what is left.
+4. Track credit-card spending separately to avoid hidden overspending.
+5. Review anomalies monthly and tag one-off expenses so they do not distort the budget.

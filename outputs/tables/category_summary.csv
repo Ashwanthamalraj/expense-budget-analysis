@@ -1,0 +1,13 @@
+category,total,transactions,avg_txn,share_pct
+Rent,144000.0,12,12000.0,33.4
+Groceries,61020.03,98,622.65,14.2
+Shopping,45864.01,40,1146.6,10.6
+Utilities,42863.26,36,1190.65,9.9
+Dining Out,36123.55,78,463.12,8.4
+Transport,27174.17,142,191.37,6.3
+Travel,20550.76,6,3425.13,4.8
+Entertainment,19060.77,40,476.52,4.4
+Misc,11375.22,36,315.98,2.6
+Education,8877.66,7,1268.24,2.1
+Subscriptions,7764.0,36,215.67,1.8
+Health,6337.65,7,905.38,1.5

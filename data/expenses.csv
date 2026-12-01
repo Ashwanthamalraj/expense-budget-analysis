@@ -1,0 +1,539 @@
+expense_id,expense_date,category_id,description,amount,payment_method
+1,2025-01-01,1,House rent,12000.0,Debit Card
+2,2025-01-01,4,Bus/metro,253.55,Debit Card
+3,2025-01-03,8,Gym,200.44,Credit Card
+4,2025-01-03,2,Mobile recharge,1337.7,UPI
+5,2025-01-03,3,Milk & dairy,906.95,UPI
+6,2025-01-05,6,Gaming,584.74,UPI
+7,2025-01-05,4,Cab ride,180.26,Credit Card
+8,2025-01-05,10,Cloud storage,199.0,UPI
+9,2025-01-06,12,Gifts,412.74,Cash
+10,2025-01-06,3,Vegetables & fruits,786.75,UPI
+11,2025-01-07,2,Mobile recharge,532.01,Debit Card
+12,2025-01-07,4,Fuel,119.51,Credit Card
+13,2025-01-08,5,Food delivery,263.81,UPI
+14,2025-01-09,7,Home items,912.81,UPI
+15,2025-01-09,3,Milk & dairy,669.31,UPI
+16,2025-01-10,9,Online course,523.91,Credit Card
+17,2025-01-10,10,Streaming,149.0,Credit Card
+18,2025-01-11,3,Milk & dairy,369.53,UPI
+19,2025-01-12,3,Milk & dairy,877.5,Cash
+20,2025-01-13,5,Food delivery,482.1,Credit Card
+21,2025-01-13,5,Cafe,363.48,Credit Card
+22,2025-01-13,5,Food delivery,589.82,UPI
+23,2025-01-15,10,Music app,299.0,Credit Card
+24,2025-01-15,4,Cab ride,208.7,UPI
+25,2025-01-17,2,Mobile recharge,1423.25,UPI
+26,2025-01-19,12,Other,348.18,UPI
+27,2025-01-20,6,Gaming,364.28,Cash
+28,2025-01-20,3,Milk & dairy,979.72,UPI
+29,2025-01-20,4,Fuel,286.53,UPI
+30,2025-01-21,5,Restaurant,478.84,Debit Card
+31,2025-01-21,4,Fuel,199.98,UPI
+32,2025-01-22,6,Gaming,430.06,UPI
+33,2025-01-22,3,Milk & dairy,757.86,Cash
+34,2025-01-22,4,Fuel,264.51,Cash
+35,2025-01-24,3,Supermarket,398.66,Credit Card
+36,2025-01-25,7,Clothes,1743.12,Cash
+37,2025-01-25,4,Cab ride,209.85,UPI
+38,2025-01-25,4,Bus/metro,133.1,Credit Card
+39,2025-01-25,4,Bus/metro,236.44,Credit Card
+40,2025-01-25,11,Train/flight,4322.7,UPI
+41,2025-01-25,4,Bus/metro,245.63,Credit Card
+42,2025-01-25,12,Donation,497.55,Credit Card
+43,2025-01-26,4,Fuel,118.17,UPI
+44,2025-01-30,7,Clothes,651.79,UPI
+45,2025-01-31,5,Cafe,550.68,UPI
+46,2025-02-01,1,House rent,12000.0,UPI
+47,2025-02-01,4,Cab ride,228.14,UPI
+48,2025-02-03,4,Bus/metro,179.86,UPI
+49,2025-02-04,3,Vegetables & fruits,608.82,UPI
+50,2025-02-05,10,Cloud storage,199.0,Credit Card
+51,2025-02-05,7,Home items,1212.97,UPI
+52,2025-02-06,5,Restaurant,279.25,UPI
+53,2025-02-07,3,Supermarket,695.94,UPI
+54,2025-02-07,5,Food delivery,468.34,Credit Card
+55,2025-02-08,3,Milk & dairy,961.8,UPI
+56,2025-02-08,12,Gifts,451.72,UPI
+57,2025-02-09,6,Movie,720.82,UPI
+58,2025-02-09,4,Fuel,134.02,UPI
+59,2025-02-10,4,Cab ride,85.21,UPI
+60,2025-02-10,10,Cloud storage,149.0,Credit Card
+61,2025-02-11,4,Fuel,325.01,Debit Card
+62,2025-02-12,6,Concert/Event,653.06,UPI
+63,2025-02-12,5,Restaurant,440.13,Cash
+64,2025-02-12,4,Bus/metro,204.76,UPI
+65,2025-02-13,12,Other,287.27,Debit Card
+66,2025-02-13,2,Internet bill,1898.53,UPI
+67,2025-02-14,2,Internet bill,1377.16,UPI
+68,2025-02-14,4,Cab ride,186.51,UPI
+69,2025-02-15,12,Other,62.71,UPI
+70,2025-02-15,10,Cloud storage,299.0,UPI
+71,2025-02-15,6,Concert/Event,558.97,Credit Card
+72,2025-02-15,3,Milk & dairy,470.96,UPI
+73,2025-02-17,7,Electronics,2346.15,UPI
+74,2025-02-17,5,Food delivery,34.84,UPI
+75,2025-02-18,7,Clothes,1144.79,Debit Card
+76,2025-02-19,4,Bus/metro,80.74,Cash
+77,2025-02-19,3,Vegetables & fruits,603.6,Debit Card
+78,2025-02-19,2,Mobile recharge,1141.08,Credit Card
+79,2025-02-21,4,Bus/metro,214.44,UPI
+80,2025-02-21,3,Vegetables & fruits,347.07,UPI
+81,2025-02-21,3,Milk & dairy,160.16,Cash
+82,2025-02-22,8,Pharmacy,604.72,UPI
+83,2025-02-22,5,Food delivery,580.4,Debit Card
+84,2025-02-22,4,Fuel,151.1,UPI
+85,2025-02-25,4,Fuel,203.68,Cash
+86,2025-02-27,3,Vegetables & fruits,507.75,Credit Card
+87,2025-03-01,1,House rent,12000.0,UPI
+88,2025-03-02,3,Vegetables & fruits,717.91,UPI
+89,2025-03-02,3,Supermarket,787.93,Credit Card
+90,2025-03-03,7,Home items,1519.06,Debit Card
+91,2025-03-04,12,Other,614.23,UPI
+92,2025-03-05,10,Music app,199.0,Debit Card
+93,2025-03-06,3,Supermarket,695.46,UPI
+94,2025-03-06,4,Fuel,39.8,UPI
+95,2025-03-06,4,Cab ride,212.55,UPI
+96,2025-03-08,4,Cab ride,181.15,Credit Card
+97,2025-03-08,3,Supermarket,438.94,Debit Card
+98,2025-03-08,3,Supermarket,650.02,Cash
+99,2025-03-08,6,Concert/Event,533.81,UPI
+100,2025-03-08,3,Milk & dairy,665.55,Debit Card
+101,2025-03-10,10,Music app,149.0,UPI
+102,2025-03-11,4,Fuel,205.09,Credit Card
+103,2025-03-11,7,Home items,1502.81,UPI
+104,2025-03-11,4,Fuel,168.46,Debit Card
+105,2025-03-12,4,Cab ride,158.2,Credit Card
+106,2025-03-12,8,Pharmacy,1055.27,UPI
+107,2025-03-12,4,Cab ride,30.0,UPI
+108,2025-03-12,4,Bus/metro,203.04,Debit Card
+109,2025-03-13,4,Cab ride,194.49,Cash
+110,2025-03-14,4,Fuel,215.31,Cash
+111,2025-03-14,5,Food delivery,131.66,UPI
+112,2025-03-15,10,Music app,299.0,Cash
+113,2025-03-15,6,Movie,464.59,UPI
+114,2025-03-16,3,Vegetables & fruits,946.22,UPI
+115,2025-03-16,4,Bus/metro,315.81,Credit Card
+116,2025-03-17,3,Vegetables & fruits,487.57,UPI
+117,2025-03-19,6,Concert/Event,777.28,Credit Card
+118,2025-03-19,4,Cab ride,165.02,UPI
+119,2025-03-19,2,Electricity bill,889.62,UPI
+120,2025-03-20,12,Gifts,374.81,UPI
+121,2025-03-23,7,Home items,817.38,UPI
+122,2025-03-23,4,Bus/metro,169.75,Debit Card
+123,2025-03-23,5,Food delivery,597.98,UPI
+124,2025-03-25,5,Restaurant,345.05,Credit Card
+125,2025-03-25,5,Cafe,436.44,Credit Card
+126,2025-03-28,12,Gifts,413.65,Credit Card
+127,2025-03-28,3,Milk & dairy,752.89,Cash
+128,2025-03-29,5,Cafe,756.02,Credit Card
+129,2025-03-29,2,Internet bill,555.91,UPI
+130,2025-03-29,2,Electricity bill,1777.91,UPI
+131,2025-03-30,9,Online course,2499.98,Cash
+132,2025-03-31,5,Restaurant,212.67,Credit Card
+133,2025-04-01,3,Milk & dairy,707.56,UPI
+134,2025-04-01,3,Vegetables & fruits,890.0,UPI
+135,2025-04-01,3,Supermarket,690.44,Debit Card
+136,2025-04-01,4,Cab ride,139.18,Credit Card
+137,2025-04-01,1,House rent,12000.0,UPI
+138,2025-04-02,9,Certification,1291.65,Debit Card
+139,2025-04-02,3,Milk & dairy,597.46,Debit Card
+140,2025-04-02,4,Bus/metro,63.41,Cash
+141,2025-04-02,4,Cab ride,305.73,Cash
+142,2025-04-03,12,Gifts,30.0,Credit Card
+143,2025-04-03,4,Fuel,197.88,UPI
+144,2025-04-05,10,Streaming,199.0,UPI
+145,2025-04-05,5,Restaurant,278.75,Credit Card
+146,2025-04-07,4,Fuel,114.06,UPI
+147,2025-04-09,3,Supermarket,717.04,UPI
+148,2025-04-10,10,Music app,149.0,Cash
+149,2025-04-11,6,Gaming,575.38,UPI
+150,2025-04-13,5,Restaurant,870.59,UPI
+151,2025-04-13,5,Food delivery,845.08,Credit Card
+152,2025-04-13,5,Restaurant,667.94,Credit Card
+153,2025-04-13,5,Cafe,517.45,Credit Card
+154,2025-04-13,4,Cab ride,71.82,Credit Card
+155,2025-04-14,4,Bus/metro,258.71,Credit Card
+156,2025-04-15,8,Gym,1339.54,UPI
+157,2025-04-15,10,Cloud storage,299.0,UPI
+158,2025-04-16,4,Fuel,181.61,UPI
+159,2025-04-16,2,Mobile recharge,377.22,UPI
+160,2025-04-16,12,Other,202.87,Debit Card
+161,2025-04-16,7,Clothes,1145.3,UPI
+162,2025-04-16,7,Electronics,1071.89,UPI
+163,2025-04-17,6,Concert/Event,381.3,Debit Card
+164,2025-04-19,4,Bus/metro,118.4,Credit Card
+165,2025-04-20,5,Food delivery,464.05,UPI
+166,2025-04-20,3,Milk & dairy,805.04,Cash
+167,2025-04-22,6,Movie,487.53,Credit Card
+168,2025-04-22,4,Bus/metro,337.13,UPI
+169,2025-04-23,2,Mobile recharge,1617.08,UPI
+170,2025-04-23,7,Home items,1387.48,Debit Card
+171,2025-04-26,3,Supermarket,855.32,Credit Card
+172,2025-04-27,4,Bus/metro,159.39,Credit Card
+173,2025-04-28,3,Milk & dairy,443.88,Debit Card
+174,2025-04-28,3,Milk & dairy,872.34,Debit Card
+175,2025-04-28,2,Internet bill,867.56,Cash
+176,2025-04-29,12,Donation,97.16,Credit Card
+177,2025-04-30,5,Restaurant,482.44,UPI
+178,2025-05-01,4,Bus/metro,182.55,Cash
+179,2025-05-01,1,House rent,12000.0,Credit Card
+180,2025-05-01,4,Cab ride,114.01,Debit Card
+181,2025-05-02,5,Restaurant,776.25,Debit Card
+182,2025-05-02,3,Milk & dairy,688.46,Credit Card
+183,2025-05-05,10,Streaming,199.0,UPI
+184,2025-05-06,2,Mobile recharge,1830.41,Credit Card
+185,2025-05-06,3,Milk & dairy,544.18,UPI
+186,2025-05-06,4,Bus/metro,101.74,Cash
+187,2025-05-06,4,Fuel,364.0,Credit Card
+188,2025-05-08,3,Vegetables & fruits,1060.62,UPI
+189,2025-05-08,7,Clothes,796.08,Credit Card
+190,2025-05-08,3,Milk & dairy,1107.68,UPI
+191,2025-05-09,4,Bus/metro,83.6,Cash
+192,2025-05-10,4,Cab ride,125.57,Debit Card
+193,2025-05-10,5,Food delivery,497.68,Cash
+194,2025-05-10,3,Milk & dairy,374.72,UPI
+195,2025-05-10,10,Music app,149.0,UPI
+196,2025-05-11,4,Bus/metro,163.74,Credit Card
+197,2025-05-11,12,Donation,149.69,UPI
+198,2025-05-13,4,Bus/metro,215.34,UPI
+199,2025-05-14,11,Hotel,513.69,UPI
+200,2025-05-14,12,Other,378.24,UPI
+201,2025-05-14,5,Food delivery,280.41,UPI
+202,2025-05-15,10,Cloud storage,299.0,Cash
+203,2025-05-15,2,Electricity bill,1297.69,Debit Card
+204,2025-05-16,5,Cafe,202.47,UPI
+205,2025-05-16,5,Cafe,115.52,UPI
+206,2025-05-19,4,Bus/metro,183.96,UPI
+207,2025-05-20,4,Bus/metro,237.58,Credit Card
+208,2025-05-20,4,Cab ride,222.92,UPI
+209,2025-05-20,3,Vegetables & fruits,725.53,Credit Card
+210,2025-05-21,12,Other,274.36,Debit Card
+211,2025-05-21,6,Concert/Event,240.55,Debit Card
+212,2025-05-23,7,Electronics,1219.61,Credit Card
+213,2025-05-23,2,Mobile recharge,1559.37,Debit Card
+214,2025-05-25,5,Restaurant,500.43,Debit Card
+215,2025-05-26,6,Concert/Event,108.67,Debit Card
+216,2025-05-27,7,Electronics,1818.33,UPI
+217,2025-05-29,3,Supermarket,520.56,UPI
+218,2025-05-29,6,Concert/Event,558.95,Cash
+219,2025-05-29,4,Cab ride,218.58,Debit Card
+220,2025-05-30,3,Supermarket,1075.6,Debit Card
+221,2025-05-30,5,Cafe,818.81,Cash
+222,2025-05-31,3,Supermarket,594.03,Credit Card
+223,2025-06-01,1,House rent,12000.0,Cash
+224,2025-06-01,3,Milk & dairy,395.8,Credit Card
+225,2025-06-01,6,Movie,561.12,UPI
+226,2025-06-02,4,Fuel,297.02,UPI
+227,2025-06-02,4,Bus/metro,150.77,UPI
+228,2025-06-02,4,Bus/metro,153.68,UPI
+229,2025-06-04,4,Fuel,257.61,UPI
+230,2025-06-04,7,Electronics,1595.86,Cash
+231,2025-06-05,9,Books,1298.0,Credit Card
+232,2025-06-05,10,Music app,199.0,Cash
+233,2025-06-05,4,Cab ride,243.44,UPI
+234,2025-06-07,2,Internet bill,1449.87,UPI
+235,2025-06-07,5,Cafe,588.86,UPI
+236,2025-06-08,4,Cab ride,216.85,Credit Card
+237,2025-06-08,5,Cafe,430.52,Credit Card
+238,2025-06-08,3,Supermarket,155.1,UPI
+239,2025-06-09,11,Train/flight,4796.58,UPI
+240,2025-06-09,4,Fuel,318.11,UPI
+241,2025-06-10,10,Streaming,149.0,Debit Card
+242,2025-06-10,3,Supermarket,386.04,UPI
+243,2025-06-10,5,Food delivery,378.93,Cash
+244,2025-06-11,12,Donation,385.98,Credit Card
+245,2025-06-11,3,Milk & dairy,701.89,Credit Card
+246,2025-06-12,12,Other,346.01,Debit Card
+247,2025-06-12,3,Supermarket,555.29,UPI
+248,2025-06-13,4,Fuel,259.83,Credit Card
+249,2025-06-14,6,Movie,461.8,UPI
+250,2025-06-15,5,Food delivery,133.4,Credit Card
+251,2025-06-15,10,Music app,299.0,UPI
+252,2025-06-15,2,Internet bill,578.0,UPI
+253,2025-06-17,3,Supermarket,644.86,Cash
+254,2025-06-18,5,Restaurant,242.99,UPI
+255,2025-06-21,7,Clothes,1687.92,Credit Card
+256,2025-06-23,4,Bus/metro,149.04,UPI
+257,2025-06-23,12,Gifts,399.9,UPI
+258,2025-06-26,7,Electronics,594.79,Debit Card
+259,2025-06-27,3,Milk & dairy,1004.66,Credit Card
+260,2025-06-27,3,Supermarket,549.87,Debit Card
+261,2025-06-28,2,Electricity bill,298.62,UPI
+262,2025-06-28,6,Movie,412.0,Credit Card
+263,2025-06-29,4,Bus/metro,175.73,UPI
+264,2025-06-29,4,Bus/metro,152.77,Credit Card
+265,2025-06-29,4,Bus/metro,145.43,UPI
+266,2025-07-01,1,House rent,12000.0,Credit Card
+267,2025-07-02,2,Internet bill,1005.42,Cash
+268,2025-07-03,5,Restaurant,622.39,Credit Card
+269,2025-07-04,12,Donation,244.87,Debit Card
+270,2025-07-05,3,Supermarket,722.77,Cash
+271,2025-07-05,10,Cloud storage,199.0,UPI
+272,2025-07-06,2,Electricity bill,1091.26,UPI
+273,2025-07-06,3,Supermarket,284.28,Cash
+274,2025-07-07,4,Bus/metro,216.63,UPI
+275,2025-07-07,4,Bus/metro,208.57,Debit Card
+276,2025-07-07,5,Restaurant,306.78,UPI
+277,2025-07-08,4,Cab ride,136.3,Debit Card
+278,2025-07-08,7,Home items,130.5,Cash
+279,2025-07-08,7,Clothes,163.49,Cash
+280,2025-07-10,5,Cafe,1093.72,UPI
+281,2025-07-10,10,Music app,149.0,UPI
+282,2025-07-10,3,Supermarket,662.93,UPI
+283,2025-07-11,5,Restaurant,646.22,UPI
+284,2025-07-11,3,Vegetables & fruits,590.65,Credit Card
+285,2025-07-11,4,Fuel,155.63,Debit Card
+286,2025-07-12,5,Food delivery,376.73,UPI
+287,2025-07-12,5,Cafe,350.83,Cash
+288,2025-07-12,12,Gifts,257.91,UPI
+289,2025-07-15,10,Streaming,299.0,Credit Card
+290,2025-07-15,6,Gaming,618.28,UPI
+291,2025-07-15,4,Bus/metro,210.87,Cash
+292,2025-07-15,7,Clothes,1131.19,Debit Card
+293,2025-07-17,6,Movie,178.21,Cash
+294,2025-07-19,3,Supermarket,653.35,Credit Card
+295,2025-07-20,4,Cab ride,148.85,UPI
+296,2025-07-21,3,Vegetables & fruits,333.39,UPI
+297,2025-07-22,4,Cab ride,162.72,UPI
+298,2025-07-23,4,Cab ride,92.58,Cash
+299,2025-07-24,11,Hotel,932.81,Credit Card
+300,2025-07-24,6,Movie,309.57,UPI
+301,2025-07-25,2,Electricity bill,507.94,Cash
+302,2025-07-26,3,Milk & dairy,431.77,Credit Card
+303,2025-07-27,4,Bus/metro,140.59,Credit Card
+304,2025-07-27,12,Other,305.21,UPI
+305,2025-07-28,4,Fuel,213.36,UPI
+306,2025-07-29,4,Cab ride,146.91,Cash
+307,2025-07-29,4,Bus/metro,172.72,Debit Card
+308,2025-07-31,4,Cab ride,211.62,UPI
+309,2025-07-31,3,Milk & dairy,605.82,Debit Card
+310,2025-08-01,1,House rent,12000.0,Debit Card
+311,2025-08-02,3,Vegetables & fruits,1070.12,UPI
+312,2025-08-03,5,Restaurant,673.7,Debit Card
+313,2025-08-03,3,Supermarket,1048.8,Cash
+314,2025-08-05,10,Streaming,199.0,Cash
+315,2025-08-05,5,Cafe,428.5,Cash
+316,2025-08-05,4,Fuel,270.39,Debit Card
+317,2025-08-05,4,Fuel,159.59,UPI
+318,2025-08-05,3,Vegetables & fruits,988.57,Credit Card
+319,2025-08-06,6,Concert/Event,388.72,Debit Card
+320,2025-08-06,4,Cab ride,240.41,UPI
+321,2025-08-08,2,Electricity bill,1714.72,UPI
+322,2025-08-10,10,Cloud storage,149.0,Credit Card
+323,2025-08-10,6,Gaming,352.23,Credit Card
+324,2025-08-10,5,Cafe,495.18,UPI
+325,2025-08-10,3,Milk & dairy,938.82,UPI
+326,2025-08-11,7,Electronics,1159.98,UPI
+327,2025-08-12,4,Cab ride,231.96,Cash
+328,2025-08-13,7,Electronics,1164.73,UPI
+329,2025-08-13,7,Clothes,1479.58,UPI
+330,2025-08-14,3,Supermarket,468.02,Credit Card
+331,2025-08-14,8,Pharmacy,1171.38,Credit Card
+332,2025-08-15,4,Fuel,292.63,UPI
+333,2025-08-15,10,Streaming,299.0,UPI
+334,2025-08-19,5,Food delivery,239.08,UPI
+335,2025-08-21,5,Cafe,574.9,Credit Card
+336,2025-08-21,5,Food delivery,247.56,UPI
+337,2025-08-21,4,Cab ride,216.47,UPI
+338,2025-08-21,9,Certification,666.5,Debit Card
+339,2025-08-23,12,Other,345.88,Credit Card
+340,2025-08-23,4,Cab ride,265.79,Credit Card
+341,2025-08-23,2,Mobile recharge,1927.13,UPI
+342,2025-08-26,4,Fuel,208.09,UPI
+343,2025-08-26,4,Cab ride,264.04,UPI
+344,2025-08-27,4,Cab ride,91.6,Debit Card
+345,2025-08-27,4,Cab ride,214.74,UPI
+346,2025-08-28,2,Electricity bill,720.01,UPI
+347,2025-08-28,6,Gaming,572.37,UPI
+348,2025-08-28,3,Supermarket,99.87,Cash
+349,2025-08-29,12,Donation,383.66,Cash
+350,2025-08-29,12,Gifts,254.53,Credit Card
+351,2025-08-30,3,Vegetables & fruits,804.85,UPI
+352,2025-08-31,4,Bus/metro,182.49,Credit Card
+353,2025-09-01,1,House rent,12000.0,UPI
+354,2025-09-01,2,Mobile recharge,1091.25,UPI
+355,2025-09-01,3,Vegetables & fruits,679.81,UPI
+356,2025-09-03,12,Gifts,301.96,UPI
+357,2025-09-03,4,Fuel,170.4,Credit Card
+358,2025-09-05,10,Cloud storage,199.0,Credit Card
+359,2025-09-05,4,Fuel,111.95,Cash
+360,2025-09-06,7,Electronics,1976.81,Debit Card
+361,2025-09-07,3,Milk & dairy,808.71,UPI
+362,2025-09-08,4,Fuel,430.19,Cash
+363,2025-09-09,4,Bus/metro,183.39,Debit Card
+364,2025-09-10,5,Food delivery,678.85,UPI
+365,2025-09-10,6,Movie,679.57,UPI
+366,2025-09-10,5,Food delivery,574.36,UPI
+367,2025-09-10,10,Music app,149.0,UPI
+368,2025-09-11,7,Clothes,966.27,Debit Card
+369,2025-09-11,12,Other,393.16,Cash
+370,2025-09-14,7,Clothes,1008.83,Cash
+371,2025-09-15,10,Cloud storage,299.0,UPI
+372,2025-09-17,2,Internet bill,1534.44,Cash
+373,2025-09-17,2,Internet bill,774.84,Cash
+374,2025-09-17,8,Doctor visit,833.2,UPI
+375,2025-09-17,6,Movie,376.84,Debit Card
+376,2025-09-18,4,Cab ride,209.39,Credit Card
+377,2025-09-19,4,Fuel,94.7,Credit Card
+378,2025-09-21,5,Food delivery,555.23,UPI
+379,2025-09-23,12,Gifts,226.67,UPI
+380,2025-09-23,3,Vegetables & fruits,492.73,Cash
+381,2025-09-23,3,Vegetables & fruits,427.02,UPI
+382,2025-09-23,3,Vegetables & fruits,370.48,UPI
+383,2025-09-24,4,Fuel,302.78,Debit Card
+384,2025-09-24,5,Restaurant,571.17,Debit Card
+385,2025-09-25,5,Restaurant,227.79,UPI
+386,2025-09-26,3,Supermarket,370.72,UPI
+387,2025-09-27,6,Movie,466.0,UPI
+388,2025-09-27,4,Fuel,228.9,Cash
+389,2025-09-28,4,Fuel,313.56,UPI
+390,2025-09-29,3,Vegetables & fruits,934.86,UPI
+391,2025-09-29,4,Bus/metro,53.82,Credit Card
+392,2025-09-30,3,Vegetables & fruits,398.68,UPI
+393,2025-09-30,3,Vegetables & fruits,854.33,UPI
+394,2025-09-30,4,Bus/metro,173.17,UPI
+395,2025-10-01,1,House rent,12000.0,UPI
+396,2025-10-01,12,Gifts,518.71,UPI
+397,2025-10-01,4,Cab ride,242.41,UPI
+398,2025-10-03,12,Other,219.03,Cash
+399,2025-10-03,7,Electronics,1483.37,Credit Card
+400,2025-10-03,5,Cafe,711.34,Cash
+401,2025-10-04,4,Cab ride,355.34,UPI
+402,2025-10-04,4,Cab ride,276.14,UPI
+403,2025-10-05,10,Cloud storage,199.0,Credit Card
+404,2025-10-06,5,Restaurant,597.56,UPI
+405,2025-10-07,4,Fuel,177.95,UPI
+406,2025-10-07,4,Fuel,254.14,UPI
+407,2025-10-09,3,Milk & dairy,1177.01,Credit Card
+408,2025-10-09,3,Vegetables & fruits,313.86,UPI
+409,2025-10-09,3,Supermarket,529.56,UPI
+410,2025-10-10,7,Home items,1080.92,UPI
+411,2025-10-10,10,Streaming,149.0,UPI
+412,2025-10-10,4,Fuel,162.97,UPI
+413,2025-10-11,12,Donation,349.1,UPI
+414,2025-10-12,6,Concert/Event,342.48,UPI
+415,2025-10-13,4,Bus/metro,168.06,Cash
+416,2025-10-13,3,Vegetables & fruits,543.65,Credit Card
+417,2025-10-14,4,Fuel,357.62,Credit Card
+418,2025-10-15,7,Clothes,740.93,Debit Card
+419,2025-10-15,10,Cloud storage,299.0,Cash
+420,2025-10-15,2,Internet bill,1662.83,Debit Card
+421,2025-10-17,4,Fuel,85.01,UPI
+422,2025-10-17,7,Home items,788.9,UPI
+423,2025-10-18,5,Cafe,533.22,UPI
+424,2025-10-18,3,Supermarket,398.2,Credit Card
+425,2025-10-20,3,Milk & dairy,1368.8,UPI
+426,2025-10-22,4,Bus/metro,221.24,UPI
+427,2025-10-24,3,Vegetables & fruits,91.87,UPI
+428,2025-10-25,5,Cafe,267.57,UPI
+429,2025-10-25,5,Food delivery,333.23,Credit Card
+430,2025-10-25,6,Gaming,463.77,Credit Card
+431,2025-10-27,5,Food delivery,441.0,UPI
+432,2025-10-27,6,Concert/Event,790.93,UPI
+433,2025-10-28,4,Fuel,320.97,UPI
+434,2025-10-28,2,Internet bill,1000.6,UPI
+435,2025-10-29,11,Hotel,4671.49,UPI
+436,2025-10-29,5,Food delivery,608.47,Credit Card
+437,2025-10-29,5,Cafe,556.1,UPI
+438,2025-10-29,6,Movie,661.59,Credit Card
+439,2025-10-30,2,Electricity bill,1049.78,UPI
+440,2025-11-01,1,House rent,12000.0,UPI
+441,2025-11-02,2,Electricity bill,989.54,Debit Card
+442,2025-11-02,5,Restaurant,366.91,Debit Card
+443,2025-11-03,4,Bus/metro,56.37,Credit Card
+444,2025-11-04,12,Gifts,88.33,Cash
+445,2025-11-05,10,Streaming,199.0,Credit Card
+446,2025-11-06,4,Bus/metro,188.1,UPI
+447,2025-11-06,4,Cab ride,215.05,Credit Card
+448,2025-11-06,7,Clothes,1266.52,UPI
+449,2025-11-06,4,Fuel,291.78,Credit Card
+450,2025-11-07,4,Fuel,179.41,UPI
+451,2025-11-08,3,Vegetables & fruits,311.44,UPI
+452,2025-11-09,2,Electricity bill,1901.58,Credit Card
+453,2025-11-10,10,Music app,149.0,Credit Card
+454,2025-11-11,4,Cab ride,142.06,UPI
+455,2025-11-12,7,Home items,1146.62,Credit Card
+456,2025-11-12,6,Gaming,445.08,UPI
+457,2025-11-12,5,Cafe,837.37,Cash
+458,2025-11-13,4,Bus/metro,54.15,Cash
+459,2025-11-14,5,Food delivery,373.82,Credit Card
+460,2025-11-14,7,Clothes,562.15,UPI
+461,2025-11-15,4,Fuel,124.98,Cash
+462,2025-11-15,10,Cloud storage,299.0,Credit Card
+463,2025-11-16,4,Fuel,209.56,Cash
+464,2025-11-17,6,Concert/Event,523.82,UPI
+465,2025-11-17,3,Supermarket,367.63,Debit Card
+466,2025-11-18,4,Cab ride,63.03,Cash
+467,2025-11-19,3,Supermarket,870.5,Credit Card
+468,2025-11-19,12,Donation,243.46,UPI
+469,2025-11-20,3,Supermarket,665.64,Debit Card
+470,2025-11-21,2,Internet bill,1370.89,Cash
+471,2025-11-22,5,Food delivery,521.41,UPI
+472,2025-11-22,7,Clothes,1718.14,UPI
+473,2025-11-22,3,Supermarket,829.67,Cash
+474,2025-11-24,5,Restaurant,544.4,UPI
+475,2025-11-29,5,Restaurant,188.39,UPI
+476,2025-11-29,4,Bus/metro,272.72,UPI
+477,2025-11-29,6,Concert/Event,562.61,UPI
+478,2025-11-29,3,Milk & dairy,456.54,UPI
+479,2025-11-29,12,Donation,601.01,UPI
+480,2025-11-30,3,Supermarket,40.31,UPI
+481,2025-11-30,9,Certification,1362.25,UPI
+482,2025-11-30,8,Gym,1133.1,UPI
+483,2025-11-30,6,Concert/Event,124.93,Cash
+484,2025-11-30,5,Food delivery,347.31,Debit Card
+485,2025-12-01,1,House rent,12000.0,Debit Card
+486,2025-12-01,5,Food delivery,550.99,Debit Card
+487,2025-12-03,3,Milk & dairy,625.59,Debit Card
+488,2025-12-03,6,Concert/Event,30.0,Debit Card
+489,2025-12-04,4,Fuel,38.87,UPI
+490,2025-12-04,6,Movie,648.75,UPI
+491,2025-12-04,4,Fuel,199.36,Debit Card
+492,2025-12-04,4,Cab ride,117.0,Credit Card
+493,2025-12-05,5,Food delivery,407.12,Cash
+494,2025-12-05,10,Streaming,199.0,Debit Card
+495,2025-12-06,5,Cafe,323.52,Credit Card
+496,2025-12-06,5,Food delivery,210.75,Debit Card
+497,2025-12-06,7,Home items,702.4,UPI
+498,2025-12-06,9,Certification,1235.37,Credit Card
+499,2025-12-06,2,Mobile recharge,905.77,UPI
+500,2025-12-06,2,Electricity bill,1630.53,UPI
+501,2025-12-07,4,Fuel,220.55,UPI
+502,2025-12-07,7,Electronics,218.53,Credit Card
+503,2025-12-07,4,Fuel,274.52,UPI
+504,2025-12-08,3,Milk & dairy,285.16,Credit Card
+505,2025-12-08,3,Supermarket,977.85,Credit Card
+506,2025-12-09,4,Bus/metro,73.7,Credit Card
+507,2025-12-09,5,Cafe,718.34,Cash
+508,2025-12-10,7,Home items,982.85,Debit Card
+509,2025-12-10,10,Music app,149.0,UPI
+510,2025-12-10,7,Clothes,1048.05,UPI
+511,2025-12-10,5,Restaurant,335.33,Cash
+512,2025-12-12,5,Cafe,516.88,Credit Card
+513,2025-12-12,4,Cab ride,342.64,UPI
+514,2025-12-12,4,Fuel,272.33,Credit Card
+515,2025-12-14,5,Food delivery,30.0,UPI
+516,2025-12-14,3,Supermarket,171.63,Cash
+517,2025-12-15,10,Streaming,299.0,Cash
+518,2025-12-18,4,Fuel,67.98,Credit Card
+519,2025-12-19,3,Milk & dairy,30.0,UPI
+520,2025-12-20,7,Clothes,1775.11,Cash
+521,2025-12-20,4,Fuel,128.05,Debit Card
+522,2025-12-20,6,Movie,575.0,Debit Card
+523,2025-12-21,2,Mobile recharge,1175.74,Debit Card
+524,2025-12-22,5,Food delivery,441.27,UPI
+525,2025-12-23,4,Fuel,80.01,UPI
+526,2025-12-23,3,Supermarket,521.3,Credit Card
+527,2025-12-23,12,Gifts,270.31,UPI
+528,2025-12-24,5,Restaurant,594.18,UPI
+529,2025-12-24,4,Cab ride,229.3,UPI
+530,2025-12-26,12,Donation,346.1,Cash
+531,2025-12-26,6,Concert/Event,562.46,Cash
+532,2025-12-27,12,Donation,298.25,UPI
+533,2025-12-28,4,Cab ride,193.44,UPI
+534,2025-12-29,3,Vegetables & fruits,396.05,Cash
+535,2025-12-30,3,Milk & dairy,378.27,UPI
+536,2025-12-31,6,Concert/Event,512.65,Cash
+537,2025-12-31,3,Vegetables & fruits,719.31,UPI
+538,2025-12-31,11,Hotel,5313.49,UPI
